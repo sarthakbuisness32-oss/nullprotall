@@ -1,0 +1,15 @@
+name: NullPortals
+version: 0.2.0
+main: dev.nullportals.NullPortalsPlugin
+api-version: '26.1'
+author: NullPortals
+description: Linked vanilla-looking portals opened by command.
+commands:
+  portal:
+    description: Create, link, and unlink Null Portals.
+    usage: /portal <open|link|unlink>
+    permission: nullportals.admin
+permissions:
+  nullportals.admin:
+    description: Allows management of Null Portals.
+    default: op
